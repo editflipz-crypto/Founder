@@ -9,7 +9,7 @@ export const botConfig = {
   // - "idle"      = yellow moon
   // - "dnd"       = red do-not-disturb
   // - "invisible" = appears offline
-  presence: {Created by Own3er404}
+  presence: {
     // Current online state shown on Discord.
     status: "online",
 
